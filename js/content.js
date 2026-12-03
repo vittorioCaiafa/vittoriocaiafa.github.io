@@ -1,4 +1,4 @@
-export const CV_URL = 'https://github.com/user-attachments/files/28351370/CV_Vittorio_Caiafa_EN.pdf';
+export const CV_URL = 'assets/cv/CV_Vittorio_Caiafa_EN.pdf';
 export const EMAIL = 'vittorio.caiafa@gmail.com';
 
 export const jobs = [
