@@ -1,9 +1,9 @@
 export const en = {
     "info": {
         "name": "Vittorio Caiafa",
-        "title": "Software Engineer",
+        "title": "Full-Stack Engineer · Fintech · AI",
         "email": "vittorio.caiafa@gmail.com",
-        "description": "Passionate Software Engineer with experience in web development, specializing in creating dynamic and user-friendly applications. Skilled in JavaScript, HTML, CSS, and modern frameworks. Committed to continuous learning and delivering high-quality code.",
+        "description": "Full-Stack Engineer building fintech software at Centinel, where we automate accounts payable for finance teams. I ship features end-to-end, from API to React + TypeScript UI, working AI-first with Claude Code, TDD and CI. Software Engineer from Universidad ORT Uruguay, open to remote roles.",
         "location": "Montevideo, Uruguay"
     },
     "nav": {
@@ -19,7 +19,8 @@ export const en = {
         "remote": "Remote",
         "code": "Code",
         "demo": "Demo",
-        "send": "Send"
+        "send": "Send",
+        "hybrid": "Hybrid · Montevideo"
     },
     "contact": {
         "title": "Contact",
@@ -38,7 +39,7 @@ export const en = {
         "github": "GitHub"
     },
     "label": {
-        "hello": "Hello, I'm",
+        "hello": "Hello, I'm"
     },
     "tech": {
         "typescript": "TypeScript",
@@ -80,43 +81,34 @@ export const en = {
         "title": "Projects",
         "code": "Code",
         "demo": "Demo",
-        "subtitle": "Some of the developments and tools I've worked on.",
+        "subtitle": "Some of the products I have built.",
         "project1": {
             "title": "HomeDesign",
-            "description": "AR application to visualize and acquire home furniture.",
-            "tech1": "tech.typescript",
-            "tech2": "tech.react",
-            "tech3": "Meshy AI",
+            "description": "University thesis (93/100): turns furniture photos into 3D models with AI and places them in your home with augmented reality.",
+            "tech1": "tech.react",
+            "tech2": "React Native",
+            "tech3": "tech.dotnet",
             "tech4": "tech.postgresql",
             "tech5": "tech.aws",
-            "tech6": "tech.dotnet"
+            "tech6": "Meshy AI"
         },
         "project2": {
-            "title": "Wallet Manager",
-            "description": "Real-time data visualizer with interactive charts.",
-            "tech1": "tech.react",
+            "title": "MoneyTrack",
+            "description": "Personal finance app: accounts, recurring payments, push reminders and AI receipt scanning.",
+            "tech1": "Next.js",
             "tech2": "tech.typescript",
-            "tech3": "tech.python",
-            "tech4": "tech.postgresql",
-            "tech5": "tech.aws"
+            "tech3": "Prisma",
+            "tech4": "Supabase",
+            "tech5": "Claude API"
         },
         "project3": {
-            "title": "Cloud Infrastructure",
-            "description": "Deployment automation with Terraform, Docker and Kubernetes.",
-            "tech1": "tech.python",
-            "tech2": "tech.terraform",
-            "tech3": "tech.aws",
-            "tech4": "tech.docker",
-            "tech5": "tech.kubernetes"
-        },
-        "project4": {
-            "title": "Academic Management Platform",
-            "description": "Web system for managing courses, students and assessments.",
-            "tech1": "tech.angular",
+            "title": "Entreverde",
+            "description": "Website and plant catalog for a landscaping company, connected to a nursery management app (seeds, stock, orders, sales).",
+            "tech1": "tech.react",
             "tech2": "tech.typescript",
-            "tech3": "tech.java",
-            "tech4": "tech.springboot",
-            "tech5": "tech.mysql"
+            "tech3": "Supabase",
+            "tech4": "PWA",
+            "tech5": "Vercel"
         }
     },
     "experience": {
@@ -125,45 +117,45 @@ export const en = {
         "professionalTitle": "Professional Experience",
         "educationTitle": "Education",
         "job1": {
-            "title": "Transformation Consultant",
-            "company": "SNP Group",
-            "period": "Mar 2024 - Present",
-            "location": "common.remote",
-            "task1": "Digital transformation project management.",
-            "task2": "Business process automation.",
-            "task3": "Development of internal tools in TypeScript and React.",
-            "task4": "Collaboration with SAP teams and cloud migrations."
+            "title": "Full-Stack Software Engineer",
+            "company": "Centinel",
+            "period": "Oct 2026 - Present",
+            "location": "common.hybrid",
+            "task1": "Fintech SaaS automating accounts payable for finance teams.",
+            "task2": "45+ PRs to production in my first 6 weeks.",
+            "task3": "End-to-end features with TypeScript, React and Node.js: ERP integrations (NetSuite, Sage) and approval workflows.",
+            "task4": "AI-first workflow with Claude Code, TDD and CI quality gates."
         },
         "job2": {
-            "title": "Fullstack Developer",
-            "company": "Opti-Task",
+            "title": "Full-Stack Software Developer",
+            "company": "OptiTask",
             "period": "Sep 2025 - Present",
-            "location": "info.location",
-            "task1": "Design and implementation of REST APIs with Adonis.js.",
-            "task2": "UI development with Vue and Typescript.",
-            "task3": "Performance optimization in web applications.",
-            "task4": "Integrations with external services."
+            "location": "common.hybrid",
+            "task1": "Operations SaaS for clubs, offices and facilities.",
+            "task2": "Web and mobile features with Vue 3, Quasar and TypeScript on AWS.",
+            "task3": "REST APIs with AdonisJS.",
+            "task4": "Modules: AI-powered ticketing, QR incident reporting, task management and staff scheduling."
         },
         "job3": {
-            "title": "Fullstack Developer",
-            "company": "CodeQuality",
-            "period": "Mar 2024 - Apr 2025",
+            "title": "SAP Cutover Specialist",
+            "company": "SNP Group",
+            "period": "Apr 2024 - Present",
             "location": "common.remote",
-            "task1": "AR integration for an e-commerce platform.",
-            "task2": "3D modeling with AI tool from 2D images.",
-            "task3": "Frontend development using React and Typescript.",
-            "task4": "Backend development with .NET."
+            "task1": "SAP S/4HANA cutovers for global enterprise clients.",
+            "task2": "Critical cutover tasks, real-time monitoring and incident resolution during go-lives.",
+            "task3": "Data migrations on SNP's CrystalBridge® platform.",
+            "task4": "On-call across multiple time zones during cutover windows."
         },
         "edu1": {
-            "title": "Software Engineering",
+            "title": "Systems Engineering",
             "company": "Universidad ORT Uruguay",
             "period": "Mar 2020 - Apr 2025",
-            "description": "Extremely comprehensive training in software development, data structures, databases and agile project management."
+            "description": "Comprehensive training in software development, data structures, databases and agile project management. Thesis HomeDesign graded 93/100."
         },
         "edu2": {
             "title": "School & High School",
             "company": "Colegio Inglés",
-            "period": "2004 - 2019",
+            "period": "2003 - 2019",
             "description": "Complete pre-school, primary and secondary education at a bilingual institution, building a strong foundation in sciences, mathematics and English."
         }
     },
@@ -175,51 +167,51 @@ export const en = {
             "skill1": "tech.react",
             "skill2": "tech.typescript",
             "skill3": "tech.javascript",
-            "skill4": "tech.angular",
-            "skill5": "tech.htmlcss",
+            "skill4": "Vue 3",
+            "skill5": "tech.angular",
             "skill6": "tech.tailwind"
         },
         "backend": {
             "title": "Backend",
             "skill1": "tech.nodejs",
-            "skill2": "tech.python",
-            "skill3": "tech.java",
-            "skill4": "tech.springboot",
-            "skill5": "tech.fastapi",
+            "skill2": "Next.js",
+            "skill3": "tech.dotnet",
+            "skill4": "tech.python",
+            "skill5": "tech.java",
             "skill6": "tech.restapis"
         },
         "database": {
             "title": "Databases",
             "skill1": "tech.postgresql",
-            "skill2": "tech.mysql",
-            "skill3": "tech.mongodb",
-            "skill4": "tech.redis",
-            "skill5": "tech.sqlserver"
+            "skill2": "Supabase",
+            "skill3": "Prisma",
+            "skill4": "tech.mongodb",
+            "skill5": "SQL"
         },
         "cloud": {
             "title": "Cloud & DevOps",
             "skill1": "tech.aws",
-            "skill2": "tech.docker",
-            "skill3": "tech.kubernetes",
-            "skill4": "tech.terraform",
+            "skill2": "Azure",
+            "skill3": "Vercel",
+            "skill4": "tech.docker",
             "skill5": "tech.cicd",
-            "skill6": "tech.jenkins"
+            "skill6": "GitHub Actions"
         },
         "versionControl": {
-            "title": "Version Control",
-            "skill1": "tech.git",
-            "skill2": "tech.github",
-            "skill3": "tech.gitlab",
-            "skill4": "tech.codereview",
-            "skill5": "tech.branching"
+            "title": "AI & Tooling",
+            "skill1": "Claude Code",
+            "skill2": "Cursor",
+            "skill3": "Claude API",
+            "skill4": "Meshy AI",
+            "skill5": "tech.git"
         },
         "architecture": {
-            "title": "Architecture",
-            "skill1": "tech.microservices",
-            "skill2": "tech.restapis",
-            "skill3": "tech.systemdesign",
-            "skill4": "tech.datamigration",
-            "skill5": "tech.etl"
+            "title": "Practices",
+            "skill1": "ERP integrations",
+            "skill2": "tech.datamigration",
+            "skill3": "TDD",
+            "skill4": "PWA",
+            "skill5": "tech.codereview"
         }
     }
 };
