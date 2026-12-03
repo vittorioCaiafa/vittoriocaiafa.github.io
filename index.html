@@ -1,86 +1,146 @@
 <!DOCTYPE html>
-<html lang="es">
-
+<html lang="es" data-theme="light">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Portafolio | Vittorio Caiafa</title>
-  <link rel="stylesheet" href="css/background.css" />
-  <link rel="stylesheet" href="css/body.css" />
-  <link rel="stylesheet" href="css/button.css" />
-  <link rel="stylesheet" href="css/movement.css" />
-  <link rel="stylesheet" href="css/navbar.css" />
-  <link rel="stylesheet" href="css/footer.css" />
-  <link rel="stylesheet" href="css/title.css" />
-  <link rel="stylesheet" href="css/contact.css" />
-  <link rel="stylesheet" href="css/hero.css" />
-  <script src="sections/language-section.js" defer></script>
-  <script src="sections/contact-section.js" defer></script>
-  <script src="components/section-left.js" defer></script>
-  <script src="components/section-right.js" defer></script>
-  <script src="components/section-double.js" defer></script>
-  <script src="components/footer.js" defer></script>
-  <script src="components/navbar.js" defer></script>
-  <script src="components/navigation.js" defer></script>
-  <script src="components/button.js" defer></script>
-  <script type="module" src="js/i18n.js"></script>
-  <script src="js/script.js" defer></script>
-  <script src="js/scroll-reveal.js" defer></script>
-  <style>
-    /* Mobile iframe heights — no !important so JS auto-size can override */
-    @media (max-width: 767px) {
-      #about iframe      { height: 140vh; }
-      #skills iframe     { height: 230vh; }
-      #experience iframe { height: 280vh; }
-      #projects iframe   { height: 210vh; }
-      #contact iframe    { height: 172vh; }
-    }
-
-    /* Desktop iframe heights */
-    @media (min-width: 768px) {
-      #about iframe      { height: 100vh; }
-      #skills iframe     { height: 100vh; }
-      #experience iframe { height: 220vh; }
-      #projects iframe   { height: 100vh; }
-      #contact iframe    { height: 100vh; }
-    }
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vittorio Caiafa · Full-Stack Engineer</title>
+  <meta name="description" content="Full-Stack Engineer que construye software fintech con IA. TypeScript, React, Node.js." />
+  <meta property="og:title" content="Vittorio Caiafa · Full-Stack Engineer" />
+  <meta property="og:image" content="assets/images/me-480.jpg" />
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/images/favicon-64.png" />
+  <link rel="apple-touch-icon" href="assets/images/favicon-180.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/art.css" />
+  <script>
+    // Applied before paint so the page never flashes the wrong theme or language.
+    try {
+      const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t;
+      const l = localStorage.getItem('lang'); if (l) document.documentElement.lang = l;
+    } catch (e) {}
+  </script>
+  <script type="module" src="js/site.js"></script>
 </head>
-
 <body>
-  <!-- <video autoplay muted loop playsinline class="background-video">
-    <source src="assets/backgrounds/bg.mp4" type="video/mp4" />
-    <source
-    src="https://raw.githubusercontent.com/vittorioCaiafa/vittoriocaiafa.github.io/main/assets/backgrounds/bg.mp4"
-    type="video/mp4" />
-  </video> -->
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
 
-  <div class="content">
-    <header>
-      <navbar-comp></navbar-comp>
-      <navigation-comp></navigation-comp>
-    </header>
-    <section id="about" style="overflow: hidden;">
-      <iframe src="about.html" scrolling="no" style="width: 100%; border: none; "></iframe>
+  <header class="nav-wrap">
+    <nav class="nav glass">
+      <a class="brand" href="#top"><img class="brand-photo" src="assets/images/me-480.jpg" alt="" width="32" height="32" /><span class="brand-name">Vittorio Caiafa</span></a>
+      <div class="nav-links">
+        <a href="#about" data-t="nav.about"></a>
+        <a href="#experience" data-t="nav.experience"></a>
+        <a href="#projects" data-t="nav.projects"></a>
+        <a href="#skills" data-t="nav.skills"></a>
+      </div>
+      <div class="nav-actions">
+        <button class="icon-btn" id="lang-btn" type="button" data-t="nav.lang"></button>
+        <button class="icon-btn" id="theme-btn" type="button" data-t-aria="nav.theme">
+          <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <a class="pill pill-grad" href="#contact"><span data-t="nav.cta"></span> <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="badge reveal"><span class="dot"></span><span data-t="hero.badge"></span></p>
+      <h1 class="hero-title reveal">
+        <span data-t="hero.pre"></span>
+        <span class="grad-word" data-t="hero.word"></span>
+        <span data-t="hero.post"></span>
+      </h1>
+      <p class="hero-sub reveal" data-t="hero.sub"></p>
+      <div class="hero-ctas reveal">
+        <a class="pill pill-grad" href="#projects"><span data-t="hero.primary"></span> <span aria-hidden="true">→</span></a>
+        <a class="pill pill-ghost" id="cv-link" target="_blank" rel="noopener"><span data-t="hero.secondary"></span> <span aria-hidden="true">↓</span></a>
+      </div>
+
+      <div class="window reveal" id="editor">
+        <div class="win-tabs" role="tablist" id="file-tabs"></div>
+        <div class="win-body">
+          <div class="win-left">
+            <div class="chat" id="chat" aria-live="polite"></div>
+            <div class="prompt">
+              <span id="prompt-text"></span>
+              <span class="send" id="send" aria-hidden="true">↑</span>
+            </div>
+          </div>
+          <div class="win-right">
+            <pre class="code" id="code" aria-label="code"></pre>
+            <div class="terminal" id="terminal"></div>
+          </div>
+        </div>
+      </div>
     </section>
-    <section id="skills" style="overflow: hidden;">
-      <iframe src="skills.html" scrolling="no"
-        style="width: 100%; border: none; overflow: hidden; display: block;"></iframe>
+
+    <section class="marquee" aria-label="Companies and technologies">
+      <div class="marquee-track" id="marquee"></div>
     </section>
-    <section id="experience" style="overflow: hidden;">
-      <iframe src="experience.html" scrolling="no"
-        style="width: 100%; border: none; overflow: hidden; display: block;"></iframe>
+
+    <section class="section" id="about">
+      <div class="about-grid">
+        <div class="reveal">
+          <h2 class="section-title" data-t="about.title"></h2>
+          <p class="lead" data-t="about.body"></p>
+        </div>
+        <div class="facts reveal" id="facts"></div>
+      </div>
     </section>
-    <section id="projects" style="overflow: hidden;">
-      <iframe src="projects.html" scrolling="no"
-        style="width: 100%; border: none; overflow: hidden; display: block;"></iframe>
+
+    <section class="section" id="experience">
+      <header class="section-head reveal">
+        <h2 class="section-title" data-t="experience.title"></h2>
+        <p class="section-sub" data-t="experience.sub"></p>
+      </header>
+      <ol class="timeline" id="jobs"></ol>
+      <h3 class="sub-title reveal" data-t="experience.eduTitle"></h3>
+      <div class="edu" id="edu"></div>
     </section>
-    <section id="contact" style="overflow: hidden;">
-      <iframe src="contact.html" scrolling="no"
-        style="width: 100%; border: none; overflow: hidden; display: block;"></iframe>
+
+    <section class="section" id="projects">
+      <header class="section-head reveal">
+        <h2 class="section-title" data-t="projects.title"></h2>
+        <p class="section-sub" data-t="projects.sub"></p>
+      </header>
+      <div class="cards" id="project-cards"></div>
     </section>
-    <footer-comp></footer-comp>
-  </div>
+
+    <section class="section" id="skills">
+      <header class="section-head reveal">
+        <h2 class="section-title" data-t="skills.title"></h2>
+        <p class="section-sub" data-t="skills.sub"></p>
+      </header>
+      <div class="skill-grid" id="skill-grid"></div>
+      <h3 class="sub-title reveal" data-t="skills.langs"></h3>
+      <div class="langs" id="langs"></div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="cta-card reveal">
+        <h2 class="cta-title" data-t="contact.title"></h2>
+        <p class="section-sub" data-t="contact.sub"></p>
+        <div class="cta-actions">
+          <a class="pill pill-grad" id="mail-link"><span data-t="contact.email"></span> <span aria-hidden="true">↗</span></a>
+          <button class="pill pill-ghost" id="copy-btn" type="button"><span id="email-text"></span> · <span id="copy-label" data-t="contact.copy"></span></button>
+        </div>
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/vittorio-caiafa/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://github.com/vittorioCaiafa" target="_blank" rel="noopener">GitHub ↗</a>
+          <a id="cv-link-2" target="_blank" rel="noopener" data-t="contact.cv"></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year"></span> Vittorio Caiafa</span>
+    <span data-t="footer"></span>
+  </footer>
 </body>
-
 </html>
